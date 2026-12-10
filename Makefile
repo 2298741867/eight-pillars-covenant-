@@ -12,6 +12,7 @@ build:
 
 test:
 	node validate-site.js
+	node --test
 
 deploy:
 	SITE_URL=$(SITE_URL) CUSTOM_DOMAIN=$(CUSTOM_DOMAIN) node build-site.js
